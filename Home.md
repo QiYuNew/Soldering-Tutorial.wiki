@@ -8,7 +8,7 @@
 1. If the head of soldering iron is black, means it's burned. Use sandpaper to polish it and melt tin lead solder to fully cover it.
 2. The color of healthy iron head is silver, fully covered by tin lead solder.
 3. Before and after each use, use soldering paste to wash the iron head.
-Here the soldering paste which I recommend: Pro'skit Solder Paste
+Here the soldering paste which I recommend: 
 [Pro'skit Solder Paste](https://www.amazon.com/Proskit-8S005-Acid-free-Soldering-Solder/dp/B06X6CYVR4/ref=sr_1_1?dchild=1&keywords=Pro%27sKit+soldering+paste&qid=1598755699&sr=8-1)
 <img src="images/0.jpg" width=50% height=50%>
 
