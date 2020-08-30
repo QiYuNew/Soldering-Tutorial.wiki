@@ -24,12 +24,17 @@ Here the soldering paste which I recommend:
 3. Cover the soldering surface of PCB board with some solder paste and tin lead solder.
 <img src="images/3.jpg" width=50% height=50%>
 
-
 <img src="images/4.jpg" width=50% height=50%>
+
+4. Put the wires above the soldering point, press with the soldering iron genteelly. For 18 awe, recommend temperature: not less than 350 Celsius.
 <img src="images/5.jpg" width=50% height=50%>
+
 <img src="images/6.jpg" width=50% height=50%>
+
 <img src="images/7.jpg" width=50% height=50%>
+
 <img src="images/8.jpg" width=50% height=50%>
+
 <img src="images/9.jpg" width=50% height=50%>
 
 ---
