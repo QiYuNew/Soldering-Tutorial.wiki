@@ -21,6 +21,7 @@ All the pictures in this tutorial is taken by You.
 ## Solder Wire and Wire
 <img src="images/10.jpg" width=50% height=50%>
 <img src="images/11.jpg" width=50% height=50%>
+
 ---
 
 ## Solder 3.5mm Banana Connector
@@ -28,6 +29,7 @@ All the pictures in this tutorial is taken by You.
 <img src="images/13.jpg" width=50% height=50%>
 <img src="images/14.jpg" width=50% height=50%>
 <img src="images/15.jpg" width=50% height=50%>
+
 ---
 
 ## Solder XT Series Connector
