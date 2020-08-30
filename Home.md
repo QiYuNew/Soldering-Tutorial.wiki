@@ -84,7 +84,7 @@ For 18 AWG wire, recommend temperature: not less than 350 Celsius. The larger di
 <div align=center><img src="images/17.jpg" width=50% height=50%></div>
 
 3. Prepare a wire which head is covered by tin lead solder. Place the head of the wire above the soldering point and adjust the angle of the soldering iron to make the contact surface larger. What we need here is making them fully melted ASAP, because the larger diameter of the wire, the faster the heat loss.  
-Recommend temperature: 3450 celsius or higher.
+Recommend temperature: 450 celsius or higher.
 <div align=center><img src="images/18.jpg" width=50% height=50%></div>
 <div align=center><img src="images/19.jpg" width=50% height=50%></div>
 <div align=center><img src="images/20.jpg" width=50% height=50%></div>  
