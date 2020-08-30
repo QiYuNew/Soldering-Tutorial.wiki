@@ -55,9 +55,14 @@ For 18 AWG wire, recommend temperature: not less than 350 Celsius. The larger di
 ## Solder 3.5mm Banana Connector
 1. Drilling a hole in the wood is the recommended way to place a connecter. Fill the hole with tin lead solder.
 <div align=center><img src="images/12.jpg" width=50% height=50%></div>  
-2. 
-<div align=center><img src="images/13.jpg" width=50% height=50%></div>
+
+2. Prepare a wire which head is covered by tin lead solder. Insert the wire and Use the soldering iron "boil" them to ensure fully melted. Recommend temperature: 350 celsius. 
+<div align=center><img src="images/13.jpg" width=50% height=50%></div>  
+
+3. Wait for cooling down. Don't touch!
 <div align=center><img src="images/14.jpg" width=50% height=50%></div>
+
+4. Wrapped with heat shrink tube.
 <div align=center><img src="images/15.jpg" width=50% height=50%></div>
 
 ---
