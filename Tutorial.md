@@ -7,11 +7,11 @@
 
 # Contents
 - [Maintenance of Soldering Iron](#maintenance-of-soldering-iron)  
-- [Solder Wire on PCB Board](#solder-wire-on-pcb-board)  
+- [Soldering Wire on PCB Board](#soldering-wire-on-pcb-board)  
 - [Power Distributor Board Wrapped With Heat Shrink Tube](#power-distributor-board-wrapped-with-heat-shrink-tube)  
 - [Soldering Wires and Wires](#soldering-wires-and-wires)  
-- [Solder 3.5mm Banana Connector](#solder-3.5mm-banana-connector)  
-- [Solder XT Series Connector](#solder-xt-series-connector)  
+- [Soldering 3.5mm Banana Connector](#soldering-3.5mm-banana-connector)  
+- [Soldering XT Series Connector](#soldering-xt-series-connector)  
 
 
 ---
@@ -26,7 +26,7 @@ Here the soldering paste which I recommend:
 
 ---
 
-## Solder Wire on PCB Board
+## Soldering Wire on PCB Board
 1. Since the wire is multi-stranded, and needs to be twisted. Dip some solder paste.  
 <div align=center><img src="images/1.jpg" width=50% height=50%></div>  
 
@@ -64,7 +64,7 @@ For 18 AWG wire, recommend temperature: not less than 350 Celsius. The larger di
 
 ---
 
-## Solder 3.5mm Banana Connector
+## Soldering 3.5mm Banana Connector
 1. Drilling a hole in the wood is the recommended way to place a connecter. Fill the hole with tin lead solder.
 <div align=center><img src="images/12.jpg" width=50% height=50%></div>  
 
@@ -79,7 +79,7 @@ For 18 AWG wire, recommend temperature: not less than 350 Celsius. The larger di
 
 ---
 
-## Solder XT Series Connector
+## Soldering XT Series Connector
 1. Typically if we need large current to go through, we should use XT60 connector. Like MultiCopter, we need use 10 AWG or 12 AWG silicon wire. There will be lots of heat accumulation during soldering. In order to protect the connector from melting, I recommend plug the male and female connector.
 <div align=center><img src="images/16.jpg" width=50% height=50%></div>  
 
