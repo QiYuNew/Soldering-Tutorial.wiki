@@ -17,7 +17,9 @@ Here the soldering paste which I recommend:
 ## Solder Wire on PCB Board
 1. Since the wire is multi-stranded, and needs to be twisted. Dip some solder paste.
 <img src="images/1.jpg" width=50% height=50%>
+2. Cover the head of the wires with tin lead solder.
 <img src="images/2.jpg" width=50% height=50%>
+3. Cover the soldering surface of PCB board with some solder paste and tin lead solder.
 <img src="images/3.jpg" width=50% height=50%>
 <img src="images/4.jpg" width=50% height=50%>
 <img src="images/5.jpg" width=50% height=50%>
