@@ -2,6 +2,7 @@ Welcome to the Soldering-Tutorial!
 
 All the pictures in this tutorial is taken by You.
 ![test image size](images/0.jpg){:height="50%" width="50%"}
+<img src="images/0.jpg" width=50% height=50%>
 ![0](images/1.jpg)
 ![0](images/2.jpg)
 ![0](images/3.jpg)
