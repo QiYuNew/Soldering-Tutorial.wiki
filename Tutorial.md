@@ -26,7 +26,7 @@ Here the soldering paste which I recommend:
 
 <div align=center><img src="images/4.jpg" width=50% height=50%></div>
 
-4. Put the wires above the soldering point, press with the soldering iron genteelly. Wait for the solder to fully melted.
+4. Place the wires above the soldering point, press with the soldering iron genteelly. Wait for the solder to fully melted.
 For 18 AWG wire, recommend temperature: not less than 350 Celsius. The larger diameter of the wire, the faster the heat loss.  
 <div align=center><img src="images/5.jpg" width=50% height=50%></div>  
 
@@ -47,7 +47,7 @@ For 18 AWG wire, recommend temperature: not less than 350 Celsius. The larger di
 1. Twist the head of the wire, dip some solder paste. Cover with tin lead solder.
 <div align=center><img src="images/10.jpg" width=50% height=50%></div>  
 
-2. Stagger the wires, use soldering iron melt the soldering points. Wrapped with heat shrink tube.
+2. Stagger the wires, use soldering iron melt the soldering points. Recommend temperature: 350 celsius. Wrapped with heat shrink tube.
 <div align=center><img src="images/11.jpg" width=50% height=50%></div>
 
 ---
@@ -68,9 +68,16 @@ For 18 AWG wire, recommend temperature: not less than 350 Celsius. The larger di
 ---
 
 ## Solder XT Series Connector
-<div align=center><img src="images/16.jpg" width=50% height=50%></div>
+1. Typically if we need large current to go through, we should use XT60 connector. Like MultiCopter, we need use 10 AWG or 12 AWG silicon wire. There will be lots of heat accumulation during soldering. In order to protect the connector from melting, I recommend plug the male and female connector.
+<div align=center><img src="images/16.jpg" width=50% height=50%></div>  
+
+2. Cover the soldering point with solder paste and tin lead solder.
 <div align=center><img src="images/17.jpg" width=50% height=50%></div>
-<div align=center><img src="images/18.jpg" width=50% height=50%></div>
+
+3. Prepare a wire which head is covered by tin lead solder. Place the head of the wire above the soldering point and adjust the angle of the soldering iron to make the contact surface larger. What we need here is making them fully melted ASAP, because the larger diameter of the wire, the faster the heat loss. 
+<div align=center><img src="images/18.jpg" width=50% height=50%></div>  
+
+4. 
 <div align=center><img src="images/19.jpg" width=50% height=50%></div>
 <div align=center><img src="images/20.jpg" width=50% height=50%></div>
 <div align=center><img src="images/21.jpg" width=50% height=50%></div>
