@@ -31,10 +31,12 @@ For 18 AWG wire, recommend temperature: not less than 350 Celsius. The larger di
 <div align=center><img src="images/5.jpg" width=50% height=50%></div>  
 
 5. Qualified soldering point is shining, the parabolic shape is smooth. Not too big(easy to crack), not to small(cannot stand big current).  
-<div align=center><img src="images/6.jpg" width=50% height=50%></div>
+<div align=center><img src="images/6.jpg" width=50% height=50%></div>  
 
-<div align=center><img src="images/7.jpg" width=50% height=50%></div>
+6. Cover the soldering points with hot glue.
+<div align=center><img src="images/7.jpg" width=50% height=50%></div>  
 
+## Power Distributor Board Wrapped With Heat Shrink Tube
 <div align=center><img src="images/8.jpg" width=50% height=50%></div>
 
 <div align=center><img src="images/9.jpg" width=50% height=50%></div>
