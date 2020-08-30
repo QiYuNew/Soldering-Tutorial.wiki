@@ -45,6 +45,7 @@ For 18 AWG wire, recommend temperature: not less than 350 Celsius. The larger di
 
 6. Cover the soldering points with hot glue.
 <div align=center><img src="images/7.jpg" width=50% height=50%></div>  
+
 ---
 
 ## Soldering Wires and Wires
