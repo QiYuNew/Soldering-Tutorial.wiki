@@ -30,7 +30,7 @@ Here the soldering paste which I recommend:
 For 18 AWG wire, recommend temperature: not less than 350 Celsius. The larger diameter of the wire, the faster the heat loss.  
 <div align=center><img src="images/5.jpg" width=50% height=50%></div>  
 
-5. Qualified soldering point is shining, the parabolic shape is smooth. Not too big(easy to crack), not to small(cannot stand big current).  
+5. Qualified soldering point is shining, the parabolic shape is smooth. Not too big(easy to crack), not to small(cannot stand large current).  
 <div align=center><img src="images/6.jpg" width=50% height=50%></div>  
 
 6. Cover the soldering points with hot glue.
@@ -43,8 +43,11 @@ For 18 AWG wire, recommend temperature: not less than 350 Celsius. The larger di
 
 ---
 
-## Solder Wire and Wire
-<div align=center><img src="images/10.jpg" width=50% height=50%></div>
+## Soldering Wires and Wires
+1. Twist the head of the wire, dip some solder paste. Cover with tin lead solder.
+<div align=center><img src="images/10.jpg" width=50% height=50%></div>  
+
+2. Stagger the wires, use soldering iron melt the soldering points. Wrapped with heat shrink tube.
 <div align=center><img src="images/11.jpg" width=50% height=50%></div>
 
 ---
