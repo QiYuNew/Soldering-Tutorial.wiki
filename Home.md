@@ -1,6 +1,6 @@
-Welcome to the Soldering-Tutorial!
+# Welcome to the Soldering-Tutorial!
 
-All the pictures in this tutorial is taken by You.
+# All the pictures in this tutorial are taken by Yu Qi.
 
 ---
 
