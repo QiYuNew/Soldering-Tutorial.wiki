@@ -49,6 +49,7 @@ For 18 AWG wire, recommend temperature: not less than 350 Celsius. The larger di
 <div align=center><img src="images/7.jpg" width=50% height=50%></div>  
 
 ## Power Distributor Board Wrapped With Heat Shrink Tube
+More compact insulation method for power distributor board.
 <div align=center><img src="images/8.jpg" width=50% height=50%></div>
 
 <div align=center><img src="images/9.jpg" width=50% height=50%></div>
