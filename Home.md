@@ -9,28 +9,28 @@
 2. The color of healthy iron head is silver, fully covered by tin lead solder.
 3. Before and after each use, use soldering paste to wash the iron head.
 Here the soldering paste which I recommend: 
-[Pro'skit Solder Paste](https://www.amazon.com/Proskit-8S005-Acid-free-Soldering-Solder/dp/B06X6CYVR4/ref=sr_1_1?dchild=1&keywords=Pro%27sKit+soldering+paste&qid=1598755699&sr=8-1)
+[Pro'skit Solder Paste](https://www.amazon.com/Proskit-8S005-Acid-free-Soldering-Solder/dp/B06X6CYVR4/ref=sr_1_1?dchild=1&keywords=Pro%27sKit+soldering+paste&qid=1598755699&sr=8-1)  
 <img src="images/0.jpg" width=50% height=50%>
 
 ---
 
 ## Solder Wire on PCB Board
-1. Since the wire is multi-stranded, and needs to be twisted. Dip some solder paste.
+1. Since the wire is multi-stranded, and needs to be twisted. Dip some solder paste.  
 <img src="images/1.jpg" width=50% height=50%>
 
-2. Cover the head of the wires with tin lead solder.
+2. Cover the head of the wires with tin lead solder.  
 <img src="images/2.jpg" width=50% height=50%>
 
-3. Cover the soldering surface of PCB board with some solder paste and tin lead solder.
+3. Cover the soldering surface of PCB board with some solder paste and tin lead solder.  
 <img src="images/3.jpg" width=50% height=50%>
 
 <img src="images/4.jpg" width=50% height=50%>
 
 4. Put the wires above the soldering point, press with the soldering iron genteelly. Wait for the solder to fully melted.
-For 18 AWG wire, recommend temperature: not less than 350 Celsius. The larger diameter of the wire, the faster the heat loss.
+For 18 AWG wire, recommend temperature: not less than 350 Celsius. The larger diameter of the wire, the faster the heat loss.  
 <img src="images/5.jpg" width=50% height=50%>
 
-5. Qualified soldering point is shining, the parabolic shape is smooth. Not too big(easy to crack), not to small(cannot stand big current).
+5. Qualified soldering point is shining, the parabolic shape is smooth. Not too big(easy to crack), not to small(cannot stand big current).  
 <img src="images/6.jpg" width=50% height=50%>
 
 <img src="images/7.jpg" width=50% height=50%>
