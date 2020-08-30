@@ -1,7 +1,11 @@
 # Welcome to the Soldering Tutorial!
 
-# All the pictures in this tutorial are taken by Yu Qi.
+ All the pictures in this tutorial are taken by Yu Qi.
 ## Soldering iron no less than 70 watts is recommended
+
+---
+
+## Guidelines for soldering: First cover the surface to be soldered with tin lead solder, then melt it with soldering iron.
 
 ---
 
