@@ -7,13 +7,11 @@
 
 # Contents
 - [Maintenance of Soldering Iron](#maintenance-of-soldering-iron)  
-- [Soldering Wire on PCB Board](#soldering-wire-on-pcb-board)  
-- [Power Distributor Board Wrapped With Heat Shrink Tube](#power-distributor-board-wrapped-with-heat-shrink-tube)  
+- [Soldering Wire on PCB Board](#soldering-wire-on-pcb-board)   
 - [Soldering Wires and Wires](#soldering-wires-and-wires)  
 - [Soldering 3.5mm Banana Connector](#soldering-35mm-banana-connector)  
 - [Soldering XT Series Connector](#soldering-xt-series-connector)  
-
-
+- [Power Distributor Board Wrapped With Heat Shrink Tube](#power-distributor-board-wrapped-with-heat-shrink-tube)  
 ---
 
 ## Maintenance of Soldering Iron
@@ -47,13 +45,6 @@ For 18 AWG wire, recommend temperature: not less than 350 Celsius. The larger di
 
 6. Cover the soldering points with hot glue.
 <div align=center><img src="images/7.jpg" width=50% height=50%></div>  
-
-## Power Distributor Board Wrapped With Heat Shrink Tube
-More compact insulation method for power distributor board.
-<div align=center><img src="images/8.jpg" width=50% height=50%></div>
-
-<div align=center><img src="images/9.jpg" width=50% height=50%></div>
-
 ---
 
 ## Soldering Wires and Wires
@@ -94,3 +85,12 @@ More compact insulation method for power distributor board.
 
 4. Wrapped with heat shrink tube.
 <div align=center><img src="images/21.jpg" width=50% height=50%></div>
+
+---
+
+
+## Power Distributor Board Wrapped With Heat Shrink Tube
+More compact insulation method for power distributor board.
+<div align=center><img src="images/8.jpg" width=50% height=50%></div>
+
+<div align=center><img src="images/9.jpg" width=50% height=50%></div>
