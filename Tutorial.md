@@ -10,7 +10,7 @@
 - [Soldering Wire on PCB Board](#soldering-wire-on-pcb-board)  
 - [Power Distributor Board Wrapped With Heat Shrink Tube](#power-distributor-board-wrapped-with-heat-shrink-tube)  
 - [Soldering Wires and Wires](#soldering-wires-and-wires)  
-- [Soldering 3.5mm Banana Connector](#soldering-3.5mm-banana-connector)  
+- [Soldering 3.5mm Banana Connector](#soldering-35mm-banana-connector)  
 - [Soldering XT Series Connector](#soldering-xt-series-connector)  
 
 
