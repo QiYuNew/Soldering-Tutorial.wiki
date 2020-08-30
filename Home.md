@@ -27,7 +27,7 @@ Here the soldering paste which I recommend:
 <img src="images/4.jpg" width=50% height=50%>
 
 4. Put the wires above the soldering point, press with the soldering iron genteelly. Wait for the solder to fully melted.
-For 18 awg wire, recommend temperature: not less than 350 Celsius.
+For 18 AWG wire, recommend temperature: not less than 350 Celsius. The larger diameter of the wire, the faster the heat loss.
 <img src="images/5.jpg" width=50% height=50%>
 
 <img src="images/6.jpg" width=50% height=50%>
