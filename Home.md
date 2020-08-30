@@ -36,3 +36,6 @@ All the pictures in this tutorial is taken by You.
 <img src="images/16.jpg" width=50% height=50%>
 <img src="images/17.jpg" width=50% height=50%>
 <img src="images/18.jpg" width=50% height=50%>
+<img src="images/19.jpg" width=50% height=50%>
+<img src="images/20.jpg" width=50% height=50%>
+<img src="images/21.jpg" width=50% height=50%>
