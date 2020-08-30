@@ -30,6 +30,7 @@ Here the soldering paste which I recommend:
 For 18 AWG wire, recommend temperature: not less than 350 Celsius. The larger diameter of the wire, the faster the heat loss.
 <img src="images/5.jpg" width=50% height=50%>
 
+5. Qualified soldering point is shining, the parabolic shape is smooth. Not too big(easy to crack), not to small(cannot stand big current).
 <img src="images/6.jpg" width=50% height=50%>
 
 <img src="images/7.jpg" width=50% height=50%>
